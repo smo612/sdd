@@ -1,0 +1,3 @@
+python -m digital_sic.test_residual
+
+python -m digital_sic.train_residual

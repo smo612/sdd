@@ -1,0 +1,274 @@
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5094
+   - RSI Power (After SIC): 0.0197 (↓ 18.84 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 27.79%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5014
+   - RSI Power (After SIC): 0.0201 (↓ 18.73 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 27.92%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4427
+   - RSI Power (After SIC): 0.0193 (↓ 18.73 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 42.00%
+   - After Residual SIC   : 30.38%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4436
+   - RSI Power (After SIC): 0.0188 (↓ 18.86 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 29.94%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5714
+   - RSI Power (After SIC): 0.0204 (↓ 18.86 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 26.41%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4842
+   - RSI Power (After SIC): 0.0186 (↓ 19.02 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.90%
+   - After Residual SIC   : 29.24%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.6122
+   - RSI Power (After SIC): 0.0196 (↓ 19.15 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 28.07%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5313
+   - RSI Power (After SIC): 0.0192 (↓ 19.02 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.90%
+   - After Residual SIC   : 29.46%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5378
+   - RSI Power (After SIC): 0.0187 (↓ 19.14 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.85%
+   - After Residual SIC   : 25.71%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4668
+   - RSI Power (After SIC): 0.0194 (↓ 18.77 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.88%
+   - After Residual SIC   : 28.48%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5616
+   - RSI Power (After SIC): 0.0199 (↓ 18.94 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 27.26%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5568
+   - RSI Power (After SIC): 0.0187 (↓ 19.20 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.02%
+   - After Residual SIC   : 26.82%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5003
+   - RSI Power (After SIC): 0.0191 (↓ 18.94 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.88%
+   - After Residual SIC   : 27.58%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.6798
+   - RSI Power (After SIC): 0.0196 (↓ 19.32 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 27.01%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5727
+   - RSI Power (After SIC): 0.0193 (↓ 19.10 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 28.31%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4771
+   - RSI Power (After SIC): 0.0198 (↓ 18.73 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 39.58%
+   - After Residual SIC   : 27.53%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.4804
+   - RSI Power (After SIC): 0.0178 (↓ 19.21 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 29.22%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5167
+   - RSI Power (After SIC): 0.0190 (↓ 19.03 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.75%
+   - After Residual SIC   : 27.51%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.6012
+   - RSI Power (After SIC): 0.0193 (↓ 19.19 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 41.20%
+   - After Residual SIC   : 28.57%
+============================================================
+
+
+================= [SDD Simulation Summary] =================
+→ Simulation Parameters:
+   - SNR                  : 20 dB
+   - RSI Power (Before)   : 1.5566
+   - RSI Power (After SIC): 0.0193 (↓ 19.06 dB)
+
+→ Symbol Error Rate (SER):
+   - Before SIC           : 40.89%
+   - After Analog SIC     : 40.89%
+   - After Residual SIC   : 26.91%
+============================================================
+
+
+================= [Average over 20 runs] =================
+→ RSI Power (Before SIC) : 1.5302 ± 0.0588
+
+→ RSI Power (After SIC)  : 0.0193 ± 0.0006
+
+→ RSI Suppression (dB)   : 18.99 ± 0.18 dB
+
+→ SER Before SIC           : 40.89% ± 0.00%
+
+→ SER After Analog SIC     : 40.84% ± 0.43%
+
+→ SER After Residual SIC   : 28.01% ± 1.18%
+
+============================================================
